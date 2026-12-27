@@ -465,6 +465,25 @@ nav.menu-open .nav-ctas .btn-outline {
 .skip-link:focus{left:10px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 
+
+  .hero-photo,.about-photo{width:100%;height:100%;object-fit:cover;display:block}
+  .about-img-wrap{overflow:hidden}
+  .prog-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin-bottom:16px;display:block}
+  .day-photo{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:14px;display:block}
+  #admissions,#contact{scroll-margin-top:80px}
+  .quick{display:none}
+  @media (max-width:768px){
+    .hero-visual{display:block !important}
+    .hero-stat-pill{display:none}
+    .quick{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12)}
+    .quick a{text-align:center;padding:14px 0 calc(14px + env(safe-area-inset-bottom));font-weight:600;font-size:14px;color:#222;text-decoration:none}
+    .quick a:last-child{background:var(--orange);color:#fff}
+    .wa-float{bottom:72px !important}
+    footer{padding-bottom:70px}
+  }
+  .contact-grid > *{min-width:0} .contact-item a,.contact-item p{overflow-wrap:anywhere}
+  @media (min-width:961px){ .mobile-menu-panel{display:contents} .nav-links{order:1} .nav-ctas{order:2} }
+  .mobile-menu-panel{display:contents}
 </style>
 </head>
 <body>
@@ -484,20 +503,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     </a>
 
     <!-- CTA FIRST -->
-    <div class="nav-ctas">
-      <a href="#contact" class="btn-outline">Book a Visit</a>
-      <a href="#admissions" class="btn-primary">Enroll Now</a>
-    </div>
+    <div class="mobile-menu-panel">
 
-    <!-- LINKS SECOND -->
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#programs">Programs</a></li>
-      <li><a href="#why">Why Us</a></li>
-      <li><a href="#day">Campus Life</a></li>
-      <li><a href="#admissions">Admissions</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <div class="nav-ctas">
+    <a href="#contact" class="btn-outline">Book a Visit</a>
+    <a href="#admissions" class="btn-primary">Enroll Now</a>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#day">Campus Life</a></li>
+    <li><a href="#admissions">Admissions</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+</div>
 
     <button
       class="nav-hamburger"
@@ -545,16 +567,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
         <span class="pill-label">Safe<br>Environment</span>
       </div>
       <div class="hero-img-card">
-        <div class="hero-illustration">
-          <div class="hero-emoji-grid">
-            <div class="hero-emoji-item"><span class="em">🎨</span><span>Art & Craft</span></div>
-            <div class="hero-emoji-item"><span class="em">📚</span><span>Story Time</span></div>
-            <div class="hero-emoji-item"><span class="em">🌿</span><span>Outdoor Play</span></div>
-            <div class="hero-emoji-item"><span class="em">🎵</span><span>Music & Dance</span></div>
-            <div class="hero-emoji-item"><span class="em">🔢</span><span>Early Math</span></div>
-            <div class="hero-emoji-item"><span class="em">🤝</span><span>Social Skills</span></div>
-          </div>
-        </div>
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1777056491418-d4ff81a4ad92?fm=jpg&q=70&auto=format&fit=crop&w=1100" alt="Young children sitting at a table in a classroom" onerror="this.remove()">
       </div>
       <div class="hero-stat-pill p2">
         <span class="pill-num">💛</span>
@@ -568,7 +581,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
   <div class="container">
     <div class="about-grid">
       <div class="about-visual reveal">
-        <div class="about-img-wrap">🏫</div>
+        <div class="about-img-wrap"><img class="about-photo" src="https://images.unsplash.com/photo-1578349035260-9f3d4042f1f7?fm=jpg&q=70&auto=format&fit=crop&w=900" alt="Children playing with toys on the floor" loading="lazy" onerror="this.remove()"></div>
         <div class="about-float-card fc1">
           <span class="fc-icon">🎓</span>
           <div class="fc-text"><strong>Expert Educators</strong><span>Trained & caring teachers</span></div>
@@ -625,11 +638,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
       <p class="section-lead">Thoughtfully designed programs for every stage of early childhood, from playful exploration to confident school readiness.</p>
     </div>
     <div class="programs-grid">
-      <div class="prog-card c1 reveal"><div class="prog-icon">🌸</div><h3>Preschool</h3><p>A strong early learning foundation through structured play and exploration.</p></div>
-      <div class="prog-card c2 reveal"><div class="prog-icon">🐣</div><h3>Nursery</h3><p>Play-based learning that nurtures the natural curiosity of your little one.</p></div>
-      <div class="prog-card c3 reveal"><div class="prog-icon">📖</div><h3>LKG</h3><p>Language, numbers, creativity, and the joy of early social learning.</p></div>
-      <div class="prog-card c4 reveal"><div class="prog-icon">🎓</div><h3>UKG</h3><p>Building school readiness, confidence, and a love for lifelong learning.</p></div>
-      <div class="prog-card c5 reveal"><div class="prog-icon">🏠</div><h3>Daycare</h3><p>A safe, caring second home for children of working parents.</p></div>
+      <div class="prog-card c1 reveal"><img class="prog-photo" src="https://images.unsplash.com/photo-1761208663763-c4d30657c910?fm=jpg&q=70&auto=format&fit=crop&w=500" alt="Children playing in a bright room" loading="lazy" onerror="this.remove()"><h3>Preschool</h3><p>A strong early learning foundation through structured play and exploration.</p></div>
+      <div class="prog-card c2 reveal"><img class="prog-photo" src="https://images.unsplash.com/photo-1537655780520-1e392ead81f2?fm=jpg&q=70&auto=format&fit=crop&w=500" alt="Two toddlers playing with letter cubes" loading="lazy" onerror="this.remove()"><h3>Nursery</h3><p>Play-based learning that nurtures the natural curiosity of your little one.</p></div>
+      <div class="prog-card c3 reveal"><img class="prog-photo" src="https://images.unsplash.com/photo-1771765767087-ce71e4a7916a?fm=jpg&q=70&auto=format&fit=crop&w=500" alt="Teacher showing a child numbers" loading="lazy" onerror="this.remove()"><h3>LKG</h3><p>Language, numbers, creativity, and the joy of early social learning.</p></div>
+      <div class="prog-card c4 reveal"><img class="prog-photo" src="https://images.unsplash.com/photo-1605627079912-97c3810a11a4?fm=jpg&q=70&auto=format&fit=crop&w=500" alt="Child drawing at a table" loading="lazy" onerror="this.remove()"><h3>UKG</h3><p>Building school readiness, confidence, and a love for lifelong learning.</p></div>
+      <div class="prog-card c5 reveal"><img class="prog-photo" src="https://images.unsplash.com/photo-1763310225230-6e15b125935a?fm=jpg&q=70&auto=format&fit=crop&w=500" alt="Playroom with small tables and chairs" loading="lazy" onerror="this.remove()"><h3>Daycare</h3><p>A safe, caring second home for children of working parents.</p></div>
     </div>
   </div>
 </section>
@@ -645,6 +658,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 
   <div class="day-item left reveal">
     <div class="day-content">
+      <img class="day-photo" src="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?fm=jpg&q=70&auto=format&fit=crop&w=700" alt="Group sitting on a blue carpet" loading="lazy" onerror="this.remove()">
       <div class="day-time">9:00 AM</div>
       <h3>Morning Welcome 🌞</h3>
       <p>Children begin their day with greetings, circle time, songs, and engaging group activities that create a positive start.</p>
@@ -657,6 +671,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     <div class="day-spacer"></div>
     <div class="day-dot">📚</div>
     <div class="day-content">
+      <img class="day-photo" src="https://images.unsplash.com/photo-1484820540004-14229fe36ca4?fm=jpg&q=70&auto=format&fit=crop&w=700" alt="Child stacking colourful blocks" loading="lazy" onerror="this.remove()">
       <div class="day-time">10:00 AM</div>
       <h3>Learning Through Play 📚</h3>
       <p>Interactive activities that build language, communication, creativity, early literacy, and problem-solving skills.</p>
@@ -665,6 +680,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 
   <div class="day-item left reveal">
     <div class="day-content">
+      <img class="day-photo" src="https://images.unsplash.com/photo-1587323655395-b1c77a12c89a?fm=jpg&q=70&auto=format&fit=crop&w=700" alt="Adult and child colouring" loading="lazy" onerror="this.remove()">
       <div class="day-time">11:00 AM</div>
       <h3>Creative Exploration 🎨</h3>
       <p>Art, storytelling, music, movement, and hands-on experiences that encourage imagination and self-expression.</p>
@@ -677,6 +693,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     <div class="day-spacer"></div>
     <div class="day-dot">🌈</div>
     <div class="day-content">
+      <img class="day-photo" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?fm=jpg&q=70&auto=format&fit=crop&w=700" alt="Girl holding a toy camera" loading="lazy" onerror="this.remove()">
       <div class="day-time">12:30 PM</div>
       <h3>Wrap-Up & Goodbye 🌈</h3>
       <p>Children conclude the day with reflection, sharing, and a cheerful goodbye before heading home.</p>
@@ -878,7 +895,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
         </a>
       </div>
       <div class="map-wrap reveal">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.7!2d78.3489!3d17.4927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93!2sManjeera+Pipeline+Rd+Madinaguda+Hyderabad!5e0!3m2!1sen!2sin!4v1700000000!5m2!1sen!2sin" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe title="Map to My Chhota School" src="https://www.google.com/maps?q=VR+Residency,+Manjeera+Pipeline+Road,+Madinaguda,+Hyderabad&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         <a href="https://www.google.com/maps/dir/?api=1&destination=VR+Residency+Manjeera+Pipeline+Road+Madinaguda+Hyderabad+Telangana" target="_blank" class="directions-btn">🗺️ Get Directions to My Chhota School</a>
       </div>
     </div>
@@ -897,9 +914,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
         </div>
         <p class="footer-desc">Nurturing young minds with care, creativity, confidence, and joyful learning. A home away from home for every little learner.</p>
         <div class="footer-socials">
-          <a href="#" class="social-btn">📘</a>
-          <a href="#" class="social-btn">📸</a>
-          <a href="#" class="social-btn">▶️</a>
           <a href="https://wa.me/919642130907" class="social-btn" target="_blank">💬</a>
         </div>
       </div>
@@ -937,6 +951,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
   </div>
 </footer>
 </main>
+
+<div class="quick"><a href="tel:+919642130907">Call</a><a href="#contact">Find Us</a><a href="#admissions">Enquire</a></div>
 
 <a href="https://wa.me/919642130907?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20admissions%20for%20My%20Chhota%20School." target="_blank" class="wa-float" title="Chat on WhatsApp">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
