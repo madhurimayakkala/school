@@ -7,12 +7,18 @@
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="My Chhota School – Admissions Open">
 <meta property="og:description" content="Premium preschool and daycare in Madinaguda, Hyderabad.">
+<!-- TODO: replace TODO-YOUR-DOMAIN.example everywhere below with the live domain -->
+<link rel="canonical" href="https://TODO-YOUR-DOMAIN.example/">
+<meta property="og:url" content="https://TODO-YOUR-DOMAIN.example/">
+<meta property="og:image" content="https://TODO-YOUR-DOMAIN.example/logo.jpeg">
+<meta property="og:type" content="website">
 <link rel="icon" href="logo.jpeg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Preschool", "name": "My Chhota School", "description": "Premium preschool and daycare in Madinaguda, Hyderabad.", "url": "https://TODO-YOUR-DOMAIN.example/", "logo": "https://TODO-YOUR-DOMAIN.example/logo.jpeg", "image": "https://TODO-YOUR-DOMAIN.example/logo.jpeg", "telephone": ["+919642130907", "+919642130650"], "email": "mychhotamadinaguda@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "VR Residency, Manjeera Pipeline Road, Madinaguda", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "addressCountry": "IN"}, "sameAs": ["https://www.instagram.com/my.chhota.school.madinaguda/"]}</script>
 <title>My Chhota School – Admissions Open | Madinaguda, Hyderabad</title>
 <meta name="description" content="My Chhota School – Premium preschool and daycare in Madinaguda, Hyderabad. Admissions open. Preschool, Nursery, LKG, UKG & Daycare for ages 2–6.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
   :root {
     --orange: #D1470B;
@@ -83,13 +89,7 @@
   .trust-chip .check { color: #22C55E; font-weight: 700; }
   .hero-visual { position: relative; animation: fadeUp 0.7s 0.2s ease both; }
   .hero-img-card { background: white; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-strong); aspect-ratio: 4/3.2; position: relative; display: flex; align-items: center; justify-content: center; }
-  .hero-illustration { width: 100%; height: 100%; background: linear-gradient(135deg, #FFF3E0 0%, #E8F4FD 50%, #FFF9F0 100%); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 16px; padding: 32px; }
-  .hero-emoji-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; }
-  .hero-emoji-item { background: white; border-radius: 16px; padding: 20px 12px; text-align: center; box-shadow: 0 4px 16px rgba(0,0,0,0.08); transition: transform 0.3s; }
-  .hero-emoji-item:hover { transform: translateY(-4px); }
-  .hero-emoji-item .em { font-size: 36px; display: block; margin-bottom: 8px; }
-  .hero-emoji-item span { font-size: 11px; font-weight: 600; color: var(--text-light); }
-  .hero-stat-pill { position: absolute; background: white; border-radius: 16px; padding: 12px 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.14); display: flex; align-items: center; gap: 10px; }
+  .hero-stat-pill { z-index: 2; position: absolute; background: white; border-radius: 16px; padding: 12px 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.14); display: flex; align-items: center; gap: 10px; }
   .hero-stat-pill.p1 { top: -16px; right: -16px; }
   .hero-stat-pill.p2 { bottom: -16px; left: -16px; }
   .pill-num { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 700; color: var(--orange); }
@@ -157,8 +157,7 @@
   .programs-header { text-align: center; margin-bottom: 56px; }
   .programs-header .section-lead { margin: 0 auto; }
   .programs-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
-  .prog-card { border-radius: 24px; padding: 36px 20px; text-align: center; cursor: pointer; transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1); position: relative; overflow: hidden; }
-  .prog-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: var(--shadow-strong); }
+  .prog-card { border-radius: 24px; padding: 36px 20px; text-align: center; transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1); position: relative; overflow: hidden; }
   .prog-card.c1 { background: linear-gradient(150deg, #FFF3E0, #FFD9B7); }
   .prog-card.c2 { background: linear-gradient(150deg, #E8F4FD, #C5DCF5); }
   .prog-card.c3 { background: linear-gradient(150deg, #FFFDE7, #FFF59D); }
@@ -194,15 +193,6 @@
   .trust-feat-icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
   .trust-feat h4 { font-size: 15px; font-weight: 700; margin-bottom: 5px; }
   .trust-feat p { font-size: 13px; color: var(--text-light); line-height: 1.6; }
-  .testimonials { display: flex; flex-direction: column; gap: 20px; }
-  .testimonial { background: white; border-radius: 20px; padding: 28px 28px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); border: 1.5px solid rgba(0,0,0,0.04); position: relative; }
-  .testimonial::before { content: '"'; font-family: 'Cinzel', serif; font-size: 72px; font-weight: 900; color: var(--yellow); opacity: 0.5; position: absolute; top: -10px; left: 20px; line-height: 1; }
-  .testimonial-text { font-size: 14px; line-height: 1.75; color: var(--text); margin-bottom: 18px; padding-top: 20px; }
-  .testimonial-author { display: flex; align-items: center; gap: 12px; }
-  .author-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--orange), var(--yellow)); display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700; color: white; flex-shrink: 0; }
-  .author-info strong { display: block; font-size: 14px; font-weight: 700; }
-  .author-info span { font-size: 12px; color: var(--text-light); }
-  .stars { color: var(--yellow); font-size: 14px; margin-top: 2px; }
 
   #age { background: linear-gradient(135deg, var(--blue) 0%, #1A50A0 100%); padding: 80px 0; text-align: center; position: relative; overflow: hidden; }
   .age-bg { position: absolute; inset: 0; pointer-events: none; }
@@ -239,21 +229,6 @@
   .btn-submit { width: 100%; padding: 16px; background: linear-gradient(135deg, var(--orange), var(--orange2)); color: white; border: none; border-radius: 16px; font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 6px 28px rgba(209,71,11,0.35); transition: all 0.25s; margin-top: 8px; }
   .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 36px rgba(209,71,11,0.45); }
   .btn-submit:disabled { cursor: default; transform: none; }
-
-  #urgency { background: linear-gradient(135deg, var(--dark) 0%, #2A1A3A 100%); padding: 80px 0; text-align: center; position: relative; overflow: hidden; }
-  .urgency-glow { position: absolute; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(209,71,11,0.25) 0%, transparent 70%); top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none; }
-  .urgency-content { position: relative; z-index: 2; }
-  .urgency-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--yellow); background: rgba(255,183,3,0.15); border: 1px solid rgba(255,183,3,0.3); border-radius: 50px; padding: 7px 20px; margin-bottom: 24px; animation: pulseLabel 2s ease-in-out infinite; }
-  @keyframes pulseLabel { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,183,3,0.4); } 50% { box-shadow: 0 0 0 10px rgba(255,183,3,0); } }
-  .urgency-h2 { font-family: 'Cinzel', serif; font-size: clamp(26px, 4vw, 48px); font-weight: 900; color: white; margin-bottom: 20px; }
-  .urgency-h2 span { color: var(--yellow); }
-  .urgency-p { font-size: 16px; color: rgba(255,255,255,0.7); max-width: 540px; margin: 0 auto 40px; line-height: 1.75; }
-  .urgency-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-  .btn-urgency { font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 700; padding: 16px 40px; border-radius: 50px; cursor: pointer; transition: all 0.25s; text-decoration: none; display: inline-block; }
-  .btn-urgency.primary { background: linear-gradient(135deg, var(--orange), var(--yellow)); color: white; border: none; box-shadow: 0 6px 28px rgba(209,71,11,0.4); }
-  .btn-urgency.primary:hover { transform: translateY(-2px); }
-  .btn-urgency.secondary { background: transparent; color: white; border: 2px solid rgba(255,255,255,0.4); }
-  .btn-urgency.secondary:hover { background: rgba(255,255,255,0.08); }
 
   #contact { background: var(--cream); }
   .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; }
@@ -318,20 +293,6 @@
 }
 .mobile-overlay.active{opacity:1;visibility:visible;}
 body.menu-lock{overflow:hidden;}
-.mobile-menu-panel{
-    position:absolute;
-    top:72px;
-    left:16px;
-    right:16px;
-
-    background:#fff;
-    border-radius:0 0 24px 24px;
-
-    max-height:calc(100vh - 100px);
-    overflow-y:auto;
-
-    height:auto;
-}
 #mainNav {
   position: relative;
 }
@@ -339,6 +300,10 @@ body.menu-lock{overflow:hidden;}
 .nav-inner {
   position: relative;
 }
+.prog-age{font-size:11px;font-weight:700;color:var(--orange);margin-bottom:8px}
+.form-note,.form-status{font-size:12px;line-height:1.6;color:var(--text-light);margin-top:12px;text-align:center}
+.form-status a{color:var(--blue);font-weight:600}
+#enquiry{scroll-margin-top:16px}
 .error-message{color:#d32f2f;font-size:12px;margin-top:6px;display:none;}
 .form-group.error input,.form-group.error select{border-color:#d32f2f;}
 .form-group.error .error-message{display:block;}
@@ -354,67 +319,12 @@ body.menu-lock{overflow:hidden;}
   display: flex;
 }
 
-nav.menu-open .nav-ctas {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-
-  position: absolute;
-  top: 72px;
-  left: 16px;
-  right: 16px;
-
-  background: #fff;
-
-  padding: 20px;
-  padding-bottom: 12px;
-
-  border-radius: 24px 24px 0 0;
-
-  box-shadow:
-    0 12px 32px rgba(0,0,0,.12);
-
-  z-index: 1000;
-}
-
-nav.menu-open .nav-links {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-
-  position: absolute;
-  top: 190px;
-  left: 16px;
-  right: 16px;
-
-  background: #fff;
-
-  padding: 12px 20px 20px;
-
-  border-radius: 0 0 24px 24px;
-
-  box-shadow:
-    0 12px 32px rgba(0,0,0,.12);
-
-  z-index: 1000;
-}
-
-nav.menu-open .nav-links li {
-  width: 100%;
-}
-
-nav.menu-open .nav-links a {
-  display: block;
-  width: 100%;
-  padding: 12px 0;
-}
-
-nav.menu-open .nav-ctas .btn-primary,
-nav.menu-open .nav-ctas .btn-outline {
-  width: 100%;
-  text-align: center;
-}
-
+.mobile-menu-panel{display:none}
+nav.menu-open .mobile-menu-panel{display:block;position:absolute;top:100%;left:16px;right:16px;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain;background:#fff;border-radius:24px;box-shadow:0 12px 32px rgba(0,0,0,.12)}
+nav.menu-open .nav-ctas{display:flex;flex-direction:column;gap:12px;padding:20px 20px 12px}
+nav.menu-open .nav-links{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:0 20px 16px}
+nav.menu-open .nav-links a{display:block;padding:12px 0}
+nav.menu-open .nav-ctas a{width:100%;text-align:center}
 
   .hero-inner {
     grid-template-columns: 1fr;
@@ -422,7 +332,7 @@ nav.menu-open .nav-ctas .btn-outline {
     padding: 40px 20px;
   }
 
-  .hero-visual { display: none; }
+  .hero-visual { width: 100%; max-width: 520px; margin: 0 auto; }
 
   .about-grid,
   .trust-grid,
@@ -473,7 +383,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
   #admissions,#contact{scroll-margin-top:80px}
   .quick{display:none}
   @media (max-width:768px){
-    .hero-visual{display:block !important}
     .hero-stat-pill{display:none}
     .quick{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12)}
     .quick a{text-align:center;padding:14px 0 calc(14px + env(safe-area-inset-bottom));font-weight:600;font-size:14px;color:#222;text-decoration:none}
@@ -483,7 +392,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
   }
   .contact-grid > *{min-width:0} .contact-item a,.contact-item p{overflow-wrap:anywhere}
   @media (min-width:961px){ .mobile-menu-panel{display:contents} .nav-links{order:1} .nav-ctas{order:2} }
-  .mobile-menu-panel{display:contents}
 
 /* ---- editorial layer: keeps original motion and hovers ---- */
 .section-tag,.section-tag.blue,.section-tag.yellow{font:700 24px/1.2 'Caveat',cursive;letter-spacing:0;text-transform:none;background:none;padding:0;display:block;margin-bottom:8px;rotate:-2deg}
@@ -511,7 +419,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 .prog-card.c3::before{background:var(--orange2);clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}
 .prog-card.c4::before{background:var(--yellow);border-radius:54px 54px 0 0}
 .prog-card.c5::before{background:#3E9B5F;clip-path:polygon(50% 0,100% 40%,100% 100%,0 100%,0 40%);border-radius:0}
-.prog-card:hover::before{transform:translateY(-6px) rotate(14deg)}
 .day-content{border-radius:8px 28px 8px 28px}
 .day-photo{height:220px;border:8px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.12);rotate:-1.5deg;transition:rotate .35s}
 .day-content:hover .day-photo{rotate:1deg}
@@ -577,11 +484,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     </a>
 
     <!-- CTA FIRST -->
-    <div class="mobile-menu-panel">
+    <div class="mobile-menu-panel" id="mobile-navigation">
 
   <div class="nav-ctas">
-    <a href="#contact" class="btn-outline">Book a Visit</a>
-    <a href="#admissions" class="btn-primary">Enroll Now</a>
+    <a href="#enquiry" data-enquiry="Visit" class="btn-outline">Book a Visit</a>
+    <a href="#enquiry" data-enquiry="Admission" class="btn-primary">Enroll Now</a>
   </div>
 
   <ul class="nav-links">
@@ -625,8 +532,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
       <h1 class="hero-h1">Great Beginnings<br><span>Last a Lifetime</span></h1>
       <p class="hero-sub">Nurturing young minds with care, creativity, confidence, and joyful learning in the heart of Madinaguda, Hyderabad.</p>
       <div class="hero-ctas">
-        <a href="#admissions" class="btn-hero-primary">Enroll Now</a>
-        <a href="#contact" class="btn-hero-secondary">Book a Visit</a>
+        <a href="#enquiry" data-enquiry="Admission" class="btn-hero-primary">Enroll Now</a>
+        <a href="#enquiry" data-enquiry="Visit" class="btn-hero-secondary">Book a Visit</a>
       </div>
       <div class="hero-trust">
         <div class="trust-chip"><span class="check">✓</span> Preschool & Daycare</div>
@@ -711,12 +618,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
       <h2 class="section-h2">A Program for Every <span>Young Learner</span></h2>
       <p class="section-lead">Thoughtfully designed programs for every stage of early childhood, from playful exploration to confident school readiness.</p>
     </div>
+    <!-- TODO: confirm these age bands with the school -->
     <div class="programs-grid">
-      <div class="prog-card c1 reveal"><h3>Preschool</h3><p>A strong early learning foundation through structured play and exploration.</p></div>
-      <div class="prog-card c2 reveal"><h3>Nursery</h3><p>Play-based learning that nurtures the natural curiosity of your little one.</p></div>
-      <div class="prog-card c3 reveal"><h3>LKG</h3><p>Language, numbers, creativity, and the joy of early social learning.</p></div>
-      <div class="prog-card c4 reveal"><h3>UKG</h3><p>Building school readiness, confidence, and a love for lifelong learning.</p></div>
-      <div class="prog-card c5 reveal"><h3>Daycare</h3><p>A safe, caring second home for children of working parents.</p></div>
+      <div class="prog-card c1 reveal"><h3>Preschool</h3><div class="prog-age">Ages 2–3 years</div><p>A strong early learning foundation through structured play and exploration.</p></div>
+      <div class="prog-card c2 reveal"><h3>Nursery</h3><div class="prog-age">Ages 3–4 years</div><p>Play-based learning that nurtures the natural curiosity of your little one.</p></div>
+      <div class="prog-card c3 reveal"><h3>LKG</h3><div class="prog-age">Ages 4–5 years</div><p>Language, numbers, creativity, and the joy of early social learning.</p></div>
+      <div class="prog-card c4 reveal"><h3>UKG</h3><div class="prog-age">Ages 5–6 years</div><p>Building school readiness, confidence, and a love for lifelong learning.</p></div>
+      <div class="prog-card c5 reveal"><h3>Daycare</h3><div class="prog-age">Ages 2–6 years</div><p>A safe, caring second home for children of working parents.</p></div>
     </div>
   </div>
 </section>
@@ -793,7 +701,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
       </div>
       </div>
     </div>
-  </div>
 </section>
 
 <section id="age">
@@ -811,7 +718,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
       Play · Explore · Learn · Grow
     </p>
 
-    <a href="#contact" class="btn-hero-primary">
+    <a href="#enquiry" data-enquiry="Visit" class="btn-hero-primary">
       Check Availability
     </a>
   </div>
@@ -823,7 +730,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     <h2 class="section-h2" style="text-align:center;">Come Experience <span>My Chhota School</span></h2>
     <p class="section-lead" style="text-align:center; margin: 0 auto 36px;">Schedule a visit to explore our campus, meet our educators, and see our learning environment firsthand. We'd love to welcome your family.</p>
     <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-      <a href="#contact" class="btn-hero-primary">Book a Visit</a>
+      <a href="#enquiry" data-enquiry="Visit" class="btn-hero-primary">Book a Visit</a>
       <a href="tel:+919642130907" class="btn-hero-secondary">Call Us Now</a>
     </div>
   </div>
@@ -879,12 +786,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
     </div>
   </div>
 
-  <div class="admissions-form reveal">
+  <div class="admissions-form reveal" id="enquiry">
 
 <div class="form-title">Admissions Enquiry</div>
 <div class="form-sub">Fill in the details below and continue directly on WhatsApp.</div>
 
 <form id="whatsappAdmissionForm" novalidate>
+<div class="form-group">
+<label for="enquiryType">Enquiry Type</label>
+<select id="enquiryType"><option>Admission</option><option>Visit</option></select>
+</div>
+
 <div class="form-group">
 <label for="parentName">Parent Name</label>
 <input type="text" id="parentName" required>
@@ -905,8 +817,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 
 <div class="form-group">
 <label for="childAge">Child Age</label>
-<input type="number" id="childAge" min="1" max="10" required>
-<div class="error-message">Please enter child age.</div>
+<input type="number" id="childAge" min="2" max="6" step="1" inputmode="numeric" required>
+<div class="error-message">Enter your child’s age as a whole number from 2 to 6.</div>
 </div>
 
 <div class="form-group">
@@ -918,31 +830,21 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-off
 <div class="error-message">Please select a program.</div>
 </div>
 
-<div style="background: rgba(209,71,11,0.08);padding:18px;border-radius:16px;margin-bottom:20px;text-align:center;">
-<strong>Limited Seats Available</strong>
+<div class="form-group">
+<label for="visitDate">Preferred Date (optional)</label>
+<input type="date" id="visitDate">
+<div class="error-message">Please choose today or a later date.</div>
 </div>
 
 <button type="submit" class="btn-submit">Continue on WhatsApp</button>
+<p class="form-note" id="saveNote" hidden>Your details are saved so our team can follow up.</p>
+<div class="form-status" id="formStatus" role="status" hidden><strong>Now press Send in WhatsApp</strong> so your enquiry reaches us. A preferred date is a request, not a confirmed booking.<br><a id="waFallback" href="#" target="_blank" rel="noopener">WhatsApp didn’t open? Tap here</a> or call <a href="tel:+919642130907">+91 96421 30907</a>.</div>
 </form>
 
 </div></div>
 
 </div>
 
-  </div>
-</section>
-
-<section id="urgency">
-  <div class="urgency-glow"></div>
-  <div class="container urgency-content reveal">
-    <div class="urgency-label">Act Now</div>
-    <h2 class="urgency-h2">Limited Seats Available <span></span></h2>
-    <p class="urgency-p">Admissions are filling quickly for the upcoming academic year. Secure your child's place at My Chhota School today before it's too late.</p>
-    <div class="urgency-ctas">
-      <a href="#admissions" class="btn-urgency primary">Enroll Now</a>
-      <a href="tel:+919642130907" class="btn-urgency secondary">+91 96421 30907</a>
-    </div>
-  </div>
 </section>
 
 <section id="contact">
@@ -1048,16 +950,51 @@ document.querySelectorAll('.nav-links a,.nav-ctas a').forEach(l=>l.addEventListe
 const revealEls=document.querySelectorAll('.reveal');
 const obs=new IntersectionObserver(entries=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*60);obs.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
 revealEls.forEach(el=>obs.observe(el));
-const form=document.getElementById('whatsappAdmissionForm');
-if(form){form.addEventListener('submit',e=>{e.preventDefault();const parentName=document.getElementById('parentName'),phoneNumber=document.getElementById('phoneNumber'),childName=document.getElementById('childName'),childAge=document.getElementById('childAge'),program=document.getElementById('programInterested');let valid=true;form.querySelectorAll('.form-group').forEach(g=>g.classList.remove('error'));const phoneRegex=/^[6-9]\d{9}$/;[parentName,phoneNumber,childName,childAge,program].forEach(f=>{if(!f.value.trim()){f.parentElement.classList.add('error');valid=false}});if(!phoneRegex.test(phoneNumber.value.replace(/[\s-]/g,'').replace(/^(\+91|0)/,''))){phoneNumber.parentElement.classList.add('error');valid=false}if(!valid)return;const message=`Hello,
+// TODO: paste your Google Apps Script or Formspree URL between the quotes
+const FORM_ENDPOINT='';
+const $=id=>document.getElementById(id);
+const form=$('whatsappAdmissionForm');
+const today=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('visitDate').min=today;
+$('saveNote').hidden=!FORM_ENDPOINT;
+document.querySelectorAll('[data-enquiry]').forEach(a=>a.addEventListener('click',()=>{$('enquiryType').value=a.dataset.enquiry}));
+window.addEventListener('resize',()=>{if(window.innerWidth>960)closeMenu()});
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const val=id=>$(id).value.trim();
+  form.querySelectorAll('.form-group').forEach(g=>g.classList.remove('error'));
+  $('formStatus').hidden=true;
+  const bad=[];
+  ['parentName','childName','programInterested'].forEach(id=>{if(!val(id))bad.push(id)});
+  if(!/^[6-9]\d{9}$/.test(val('phoneNumber').replace(/[\s-]/g,'').replace(/^(\+91|0)/,'')))bad.push('phoneNumber');
+  if(!/^[2-6]$/.test(val('childAge')))bad.push('childAge');
+  const d=$('visitDate');
+  if(d.validity.badInput||(d.value&&d.value<today))bad.push('visitDate');
+  if(bad.length){bad.forEach(id=>$(id).parentElement.classList.add('error'));$(bad[0]).focus();return}
+  const data={enquiryType:val('enquiryType'),parentName:val('parentName'),phone:val('phoneNumber'),childName:val('childName'),childAge:val('childAge'),program:val('programInterested'),preferredDate:d.value};
+  const message=`Hello,
 
-Parent Name: ${parentName.value}
-Phone Number: ${phoneNumber.value}
-Child Name: ${childName.value}
-Child Age: ${childAge.value}
-Program Interested In: ${program.value}
+Enquiry Type: ${data.enquiryType}
+Parent Name: ${data.parentName}
+Phone Number: ${data.phone}
+Child Name: ${data.childName}
+Child Age: ${data.childAge}
+Program Interested In: ${data.program}
+Preferred Date: ${data.preferredDate||'Not specified'}
 
-I would like to know more about admissions at My Chhota School.`;window.open('https://wa.me/919642130907?text='+encodeURIComponent(message),'_blank')})}
+I would like to know more about My Chhota School.`;
+  const url='https://wa.me/919642130907?text='+encodeURIComponent(message);
+  // Not awaited: window.open must run inside the click or browsers block it
+  if(FORM_ENDPOINT){
+    try{fetch(FORM_ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams(data),keepalive:true})
+      .then(r=>{if(!r.ok)throw 0})
+      .catch(()=>{$('saveNote').textContent='We couldn’t save your details, so please be sure to send the WhatsApp message.'});}catch(err){}
+  }
+  $('waFallback').href=url;
+  $('formStatus').hidden=false;
+  const w=window.open(url,'_blank');
+  if(w)w.opener=null;
+});
 </script>
 </body>
 </html>
